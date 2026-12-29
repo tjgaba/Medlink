@@ -8,6 +8,7 @@ namespace HealthcareTriage.API.Controllers;
 [Authorize]
 public sealed class HealthController : ControllerBase
 {
+    [AllowAnonymous]
     [HttpGet]
     public IActionResult Get()
     {
